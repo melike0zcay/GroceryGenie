@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EL\u0130F MEL\u0130KE \u00D6Z\u00C7AY\\Downloads\\GroceryGenie\\GroceryGenie\\GroceryGenie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3C457BC-2CB0-4183-B900-224892D6E10A}|GroceryGenie\\GroceryGenie.csproj|c:\\users\\el\u0130f mel\u0130ke \u00F6z\u00E7ay\\downloads\\grocerygenie\\grocerygenie\\grocerygenie\\grocerygenie\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3C457BC-2CB0-4183-B900-224892D6E10A}|GroceryGenie\\GroceryGenie.csproj|solutionrelative:grocerygenie\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3C457BC-2CB0-4183-B900-224892D6E10A}|GroceryGenie\\GroceryGenie.csproj|c:\\users\\el\u0130f mel\u0130ke \u00F6z\u00E7ay\\downloads\\grocerygenie\\grocerygenie\\grocerygenie\\grocerygenie\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3C457BC-2CB0-4183-B900-224892D6E10A}|GroceryGenie\\GroceryGenie.csproj|solutionrelative:grocerygenie\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\EL\u0130F MEL\u0130KE \u00D6Z\u00C7AY\\Downloads\\GroceryGenie\\GroceryGenie\\GroceryGenie\\GroceryGenie\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "GroceryGenie\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\EL\u0130F MEL\u0130KE \u00D6Z\u00C7AY\\Downloads\\GroceryGenie\\GroceryGenie\\GroceryGenie\\GroceryGenie\\appsettings.Development.json",
+              "RelativeToolTip": "GroceryGenie\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-26T21:36:21.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\EL\u0130F MEL\u0130KE \u00D6Z\u00C7AY\\Downloads\\GroceryGenie\\GroceryGenie\\GroceryGenie\\GroceryGenie\\appsettings.json",
+              "RelativeDocumentMoniker": "GroceryGenie\\appsettings.json",
+              "ToolTip": "C:\\Users\\EL\u0130F MEL\u0130KE \u00D6Z\u00C7AY\\Downloads\\GroceryGenie\\GroceryGenie\\GroceryGenie\\GroceryGenie\\appsettings.json",
+              "RelativeToolTip": "GroceryGenie\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-26T21:09:19.45Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 123,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 46,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

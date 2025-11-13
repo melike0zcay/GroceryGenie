@@ -1,0 +1,149 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>GroceryGenie - Anasayfa</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: #333;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 20px 20px;
+            color: white;
+        }
+
+            .header h1 {
+                font-size: 2.5rem;
+                margin-bottom: 10px;
+            }
+
+            .header p {
+                font-size: 1.2rem;
+            }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px auto;
+            max-width: 1000px;
+        }
+
+        .feature {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+            .feature:hover {
+                transform: translateY(-5px);
+            }
+
+            .feature i {
+                font-size: 2rem;
+                color: #667eea;
+                margin-bottom: 10px;
+            }
+
+            .feature h3 {
+                font-size: 1.1rem;
+                margin: 10px 0;
+            }
+
+            .feature a {
+                display: inline-block;
+                margin-top: 10px;
+                padding: 8px 15px;
+                background: linear-gradient(135deg, #667eea, #764ba2);
+                color: white;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+                .feature a:hover {
+                    background: linear-gradient(135deg, #764ba2, #667eea);
+                }
+
+        .logout {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+        }
+
+            .logout a {
+                color: white;
+                background: #ff5e57;
+                padding: 8px 15px;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+                .logout a:hover {
+                    background: #ff3b3b;
+                }
+    </style>
+</head>  
+<body>
+
+    <div class="logout">
+        <a href="/Login/Logout" >Log Out</a>
+    </div>
+
+    <div class="header">
+        <h1>GroceryGenie</h1>
+        <p>Manage your shopping lists, track products and make healthy choices!</p>
+    </div>
+
+    <div class="features">
+        <div class="feature">
+            <i class="fas fa-plus-circle"></i>
+            <h3>Add Product</h3>
+            <a href="/Product/Add">Go</a>
+        </div>
+
+        <div class="feature">
+            <i class="fas fa-list"></i>
+            <h3>List Product</h3>
+            <a href="/Product/List">Go</a>
+        </div>
+
+        <div class="feature">
+            <i class="fas fa-chart-line"></i>
+            <h3>Expenditure Analysis</h3>
+            <a href="/Expenditure/Monthly">Go</a>
+        </div>
+
+        <div class="feature">
+            <i class="fas fa-qrcode"></i>
+            <h3>Add with QR </h3>
+            <a href="/QR/Scan">Go</a>
+        </div>
+
+
+        <div class="feature">
+            <i class="fas fa-qrcode"></i>
+            <h3>Shopping List</h3>
+            <a href="/Shopping/ViewList">Go</a>
+        </div>
+    </div>
+
+</body>
+</html>

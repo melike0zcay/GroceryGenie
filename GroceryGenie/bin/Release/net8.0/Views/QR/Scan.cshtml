@@ -1,0 +1,147 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>QR ile Ürün Tara</title>
+    <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .scan-box {
+            background: #fff;
+            color: #333;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            width: 80%;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            margin-top: 1rem;
+        }
+
+        button {
+            margin-top: 1.5rem;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+            button:hover {
+                opacity: 0.9;
+            }
+
+        .error-message {
+            margin-top: 1rem;
+            color: #d9534f;
+        }
+
+        .back-btn {
+            padding: 0.6rem 1rem;
+            font-size: 0.8rem;
+            border-radius: 8px;
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s ease;
+            margin-top: 1.5rem;
+        }
+
+            .back-btn:hover {
+                background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+            }
+
+        .button-group {
+            padding: 0.6rem 1rem;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>QR Kod Tarayıcı</h2>
+    <div id="reader" style="width: 100%; max-width: 600px; margin: auto;"></div>
+
+    <form id="scanForm" method="post" action="/QR/Scan">
+        <input type="hidden" id="barcode" name="barcode" />
+    </form>
+
+    <script>
+        let scanned = false;
+
+        function onScanSuccess(decodedText, decodedResult) {
+              if (scanned) return; // daha önce okutulduysa tekrar etme
+              scanned = true;
+
+              console.log(decodedText);
+
+          // AJAX ile veriyi backend'e gönder
+          fetch('/QR/AddByBarcode', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ barcode: decodedText })
+          })
+          .then(response => {
+            if (response.redirected) {
+             window.location.href = response.url;
+            }else if(response.ok){
+                window.location.href = "/Shopping/ViewList";
+            }else{
+            throw new Error("Ürün Eklenmedi.");
+            }
+          })
+          .catch(error => {
+            console.error("Hata:", error);
+            alert("Hata oluştu: " + error);
+            scanned = false;
+          });
+        }
+
+        const html5QrCodeScanner = new Html5QrcodeScanner(
+          "reader", { fps: 10, qrbox: 250 });
+        html5QrCodeScanner.render(onScanSuccess);
+    </script>
+
+
+    <div class="button-group">
+        <a href="/Home/Index" class="back-btn">Anasayfaya Dön</a>
+    </div>
+    <div class="button-group">
+        <a href="/Shopping/ViewList" class="back-btn">Alışveriş Listesi</a>
+    </div>
+</body>
+</html>

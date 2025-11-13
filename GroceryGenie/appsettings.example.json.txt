@@ -1,0 +1,9 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=YOUR_SERVER;Database=GroceryGenie;User Id=YOUR_USER;Password=YOUR_PASSWORD;"
+  },
+"Gemini": {
+    "ApiKey": "YOUR_API_KEY"
+  }
+
+}

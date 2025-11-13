@@ -1,0 +1,391 @@
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.csproj.AssemblyReference.cache
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.GeneratedMSBuildEditorConfig.editorconfig
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.AssemblyInfoInputs.cache
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.AssemblyInfo.cs
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.csproj.CoreCompileInputs.cache
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.MvcApplicationPartsAssemblyInfo.cache
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.RazorAssemblyInfo.cache
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.RazorAssemblyInfo.cs
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\appsettings.Development.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\appsettings.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.staticwebassets.runtime.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.staticwebassets.endpoints.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.exe
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.deps.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.runtimeconfig.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.pdb
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Azure.Core.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Azure.Identity.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Humanizer.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\QRCoder.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.ClientModel.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.CodeDom.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Memory.Data.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Text.Json.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\scopedcss\bundle\GroceryGenie.styles.css
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\scopedcss\projectbundle\GroceryGenie.bundle.scp.css
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.build.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.development.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets\msbuild.GroceryGenie.Microsoft.AspNetCore.StaticWebAssets.props
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets\msbuild.GroceryGenie.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets\msbuild.build.GroceryGenie.props
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.GroceryGenie.props
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.GroceryGenie.props
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.pack.json
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryG.3DA72191.Up2Date
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\refint\GroceryGenie.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.pdb
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.genruntimeconfig.cache
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\ref\GroceryGenie.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Namotion.Reflection.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\NJsonSchema.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\NJsonSchema.Annotations.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\NJsonSchema.NewtonsoftJson.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Home\Error.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Home\Index.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Home\Privacy.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Login\Login.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Product\Add.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Product\List.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Product\Update.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\QR\Confirm.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\QR\Scan.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Register\Login\Login.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Register\Register.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Shared\Error.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Shared\_Layout.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Shared\_ValidationScriptsPartial.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Shopping\ViewList.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\_ViewImports.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\_ViewStart.cshtml
+D:\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\appsettings.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.staticwebassets.runtime.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.staticwebassets.endpoints.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.exe
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Home\Error.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Home\Index.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Home\Privacy.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Login\Login.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Product\Add.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Product\List.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Product\Update.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\QR\Confirm.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\QR\Scan.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Register\Login\Login.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Register\Register.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Shared\Error.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Shared\_Layout.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Shared\_ValidationScriptsPartial.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\Shopping\ViewList.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\_ViewImports.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Views\_ViewStart.cshtml
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.deps.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.runtimeconfig.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\GroceryGenie.pdb
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Humanizer.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Namotion.Reflection.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\NJsonSchema.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\NJsonSchema.Annotations.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\NJsonSchema.NewtonsoftJson.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\QRCoder.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.csproj.AssemblyReference.cache
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.AssemblyInfoInputs.cache
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.AssemblyInfo.cs
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.csproj.CoreCompileInputs.cache
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.RazorAssemblyInfo.cache
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.RazorAssemblyInfo.cs
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\scopedcss\bundle\GroceryGenie.styles.css
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\scopedcss\projectbundle\GroceryGenie.bundle.scp.css
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryG.3DA72191.Up2Date
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\refint\GroceryGenie.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.pdb
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\GroceryGenie.genruntimeconfig.cache
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\ref\GroceryGenie.dll
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\ELİF MELİKE ÖZÇAY\Downloads\GroceryGenie\GroceryGenie\GroceryGenie\GroceryGenie\obj\Debug\net8.0\staticwebassets.build.json.cache

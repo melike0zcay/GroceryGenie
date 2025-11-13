@@ -1,0 +1,32 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider/VSCode
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database files (if you want to keep locally, not on GitHub)
+*.mdf
+*.ldf
+*.db
+
+# appsettings secrets (gizli bilgiler)
+appsettings*.json

@@ -1,0 +1,3 @@
+﻿@using GroceryGenie
+@using GroceryGenie.Models
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers

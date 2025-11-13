@@ -1,0 +1,122 @@
+﻿@model GroceryGenie.Models.Product
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>Ürünü Listeye Ekle</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 600px;
+            background: #fff;
+            color: #333;
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 0 auto;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin: 0.5rem 0;
+        }
+
+        form {
+            margin-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="number"] {
+            padding: 0.5rem;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+            width: 100px;
+        }
+
+        button {
+            padding: 0.7rem 1.2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            width: fit-content;
+        }
+
+            button:hover {
+                background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+            }
+
+        .back-btn {
+            padding: 0.7rem 1.2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            display: inline-block;
+            transition: background 0.3s ease;
+        }
+
+            .back-btn:hover {
+                background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+            }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Ürünü Listeye Ekle</h2>
+
+        <p><strong>İsim:</strong> @Model.Name</p>
+        <p><strong>Fiyat:</strong> @Model.Price ₺</p>
+        <p><strong>Protein:</strong> @Model.Protein g</p>
+        <p><strong>Yağ:</strong> @Model.Fat g</p>
+        <p><strong>Kalori:</strong> @Model.Calories kcal</p>
+        @if (!string.IsNullOrWhiteSpace(Model.Unit))
+        {
+            <p><strong>Birim:</strong> @Model.Unit</p>
+        }
+
+        <form method="post" asp-controller="QR" asp-action="Confirm">
+            <input type="hidden" name="productId" value="@Model.Id" />
+            <div>
+                <label>Adet (@Model.Unit ?? "adet"):</label>
+                <input type="number" name="adet" min="1" value="1" required />
+            </div>
+            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                <button type="submit">Listeye Ekle</button>
+                <a href="/Home/Index" class="back-btn">Ana Sayfaya Dön</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\GroceryGenie</_PublishTargetUrl>
+    <History>True|2025-06-26T21:20:19.9581750Z||;False|2025-06-27T00:10:51.5601854+03:00||;False|2025-06-27T00:09:44.6943431+03:00||;False|2025-06-27T00:06:55.5801787+03:00||;True|2025-06-13T16:09:47.2085909+03:00||;True|2025-06-13T11:51:08.1801032+03:00||;True|2025-06-11T12:59:20.8635555+03:00||;True|2025-06-11T02:30:24.2789202+03:00||;True|2025-06-11T02:20:43.8076601+03:00||;True|2025-06-11T02:18:55.5317251+03:00||;True|2025-06-11T02:13:07.9179547+03:00||;True|2025-06-11T00:16:57.2439493+03:00||;True|2025-06-11T00:07:48.9774100+03:00||;True|2025-06-11T00:07:26.3644071+03:00||;True|2025-06-11T00:03:55.0996685+03:00||;True|2025-06-11T00:02:16.5979586+03:00||;True|2025-06-11T00:01:09.8793825+03:00||;True|2025-06-10T23:49:56.0299077+03:00||;True|2025-06-10T23:47:06.6847597+03:00||;True|2025-06-10T23:45:35.2579523+03:00||;True|2025-06-10T23:43:54.3557732+03:00||;True|2025-06-10T19:52:32.0985893+03:00||;True|2025-06-10T19:47:02.0688758+03:00||;True|2025-06-10T19:45:47.4962701+03:00||;True|2025-06-10T19:45:06.8621775+03:00||;True|2025-06-10T19:43:28.6684248+03:00||;True|2025-06-10T19:42:16.5986812+03:00||;True|2025-06-10T19:33:57.5037370+03:00||;True|2025-06-10T19:33:15.6616370+03:00||;False|2025-06-10T19:33:05.0162032+03:00||;True|2025-06-10T19:19:57.9861238+03:00||;False|2025-06-10T19:19:33.1028639+03:00||;False|2025-06-10T19:19:13.4077460+03:00||;True|2025-06-10T18:57:22.6126064+03:00||;</History>
+    <LastFailureDetails />
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="DefaultConnection">
+      <Value>Server=.%3bDatabase=GroceryGenie%3bTrusted_Connection=True%3bMultipleActiveResultSets=true%3bTrustServerCertificate=True%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>

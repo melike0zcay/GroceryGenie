@@ -1,0 +1,227 @@
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GroceryGenie - Home</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .floating-icons {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .floating-icon {
+            position: absolute;
+            font-size: 2rem;
+            color: rgba(255, 255, 255, 0.2);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-icon:nth-child(1) { left: 10%; top: 20%; animation-delay: 0s; }
+        .floating-icon:nth-child(2) { left: 25%; top: 50%; animation-delay: 1s; }
+        .floating-icon:nth-child(3) { left: 75%; top: 30%; animation-delay: 2s; }
+        .floating-icon:nth-child(4) { left: 85%; top: 60%; animation-delay: 3s; }
+        .floating-icon:nth-child(5) { left: 50%; top: 80%; animation-delay: 4s; }
+
+        .home-container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            width: 95%;
+            max-width: 1200px;
+            margin: 3rem auto;
+            animation: fadeIn 0.5s ease-in-out;
+            position: relative;
+            z-index: 1;
+            backdrop-filter: blur(10px);
+        }
+
+        .home-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .home-header h1 {
+            color: #333;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .home-header p {
+            color: #666;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .cta-button {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .cta-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .cta-secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        @@keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @@keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-icons">
+        <div class="floating-icon"><i class="fas fa-shopping-cart"></i></div>
+        <div class="floating-icon"><i class="fas fa-qrcode"></i></div>
+        <div class="floating-icon"><i class="fas fa-chart-line"></i></div>
+        <div class="floating-icon"><i class="fas fa-balance-scale"></i></div>
+        <div class="floating-icon"><i class="fas fa-apple-alt"></i></div>
+    </div>
+
+    <div class="home-container">
+        <div class="home-header">
+            <h1>Welcome to GroceryGenie</h1>
+            <p>Your smart shopping companion that makes grocery shopping easier and more efficient.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>Smart Lists</h3>
+                <p>Create and manage your shopping lists with ease</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-qrcode"></i>
+                <h3>QR Scanner</h3>
+                <p>Quickly add items to your list by scanning barcodes</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Price Tracking</h3>
+                <p>Track prices and save money on your groceries</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-balance-scale"></i>
+                <h3>Smart Comparison</h3>
+                <p>Compare prices and find the best deals</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bell"></i>
+                <h3>Smart Reminder</h3>
+                <p>Get reminders for your shopping needs</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-user-chart"></i>
+                <h3>Personal Analytics</h3>
+                <p>Analyze your shopping habits and save more</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-utensils"></i>
+                <h3>Recipe Suggestions</h3>
+                <p>Get meal ideas based on your shopping list</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-wallet"></i>
+                <h3>Budget Mode</h3>
+                <p>Set a spending limit and stay within your budget</p>
+            </div>
+        </div>
+
+        <div class="cta-buttons">
+            <a href="/Login" class="cta-button cta-primary">Get Started</a>
+            <a href="/Register" class="cta-button cta-secondary">Create Account</a>
+        </div>
+    </div>
+</body>
+</html> 

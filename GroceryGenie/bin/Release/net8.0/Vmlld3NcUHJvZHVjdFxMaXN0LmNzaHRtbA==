@@ -1,0 +1,387 @@
+﻿@model List<GroceryGenie.Models.Product>
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GroceryGenie - Product List</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .floating-icons {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .floating-icon {
+            position: absolute;
+            font-size: 2rem;
+            color: rgba(255, 255, 255, 0.2);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-icon:nth-child(1) { left: 10%; top: 20%; animation-delay: 0s; }
+        .floating-icon:nth-child(2) { left: 25%; top: 50%; animation-delay: 1s; }
+        .floating-icon:nth-child(3) { left: 75%; top: 30%; animation-delay: 2s; }
+        .floating-icon:nth-child(4) { left: 85%; top: 60%; animation-delay: 3s; }
+        .floating-icon:nth-child(5) { left: 50%; top: 80%; animation-delay: 4s; }
+
+        .list-container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            backdrop-filter: blur(10px);
+        }
+
+        .list-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .list-header h1 {
+            color: #333;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .controls {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 200px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 10px 15px 10px 40px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #667eea;
+        }
+
+        .sort-select {
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .sort-select:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+        }
+
+        .add-button {
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .add-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .products-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .products-table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .products-table th:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+
+        .products-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .products-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .products-table tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        
+
+        .home-link {
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            font-size: 2rem;
+            color: #667eea;
+            background: white;
+            border-radius: 50%;
+            padding: 0.5rem 0.7rem;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.15);
+            z-index: 10;
+            transition: background 0.2s, color 0.2s, transform 0.2s;
+            text-decoration: none;
+        }
+
+        .home-link:hover {
+            background: #667eea;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .no-products {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+        }
+
+        @@keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @@keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+
+        @@media (max-width: 768px) {
+            .list-container {
+                padding: 1rem;
+            }
+
+            .products-table {
+                display: block;
+                overflow-x: auto;
+            }
+
+            .controls {
+                flex-direction: column;
+            }
+
+            .search-box, .sort-select, .add-button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-icons">
+        <div class="floating-icon"><i class="fas fa-shopping-cart"></i></div>
+        <div class="floating-icon"><i class="fas fa-qrcode"></i></div>
+        <div class="floating-icon"><i class="fas fa-chart-line"></i></div>
+        <div class="floating-icon"><i class="fas fa-balance-scale"></i></div>
+        <div class="floating-icon"><i class="fas fa-apple-alt"></i></div>
+    </div>
+
+    <div class="list-container">
+        <a href="/" class="home-link"><i class="fas fa-home"></i></a>
+        <div class="list-header">
+            <h1>GroceryGenie</h1>
+            <p>Product List</p>
+        </div>
+
+        <div class="controls">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search Product" />
+            </div>
+            <select class="sort-select" id="sortSelect">
+                <option value="name-asc">Name (A-Z)</option>
+                <option value="name-desc">Name (Z-A)</option>
+                <option value="calories-asc">Calories (Low-High)</option>
+                <option value="calories-desc">Calories (High-Low)</option>
+                <option value="date-asc">Date (Old-New)</option>
+                <option value="date-desc">Date (New-Old)</option>
+            </select>
+            <a href="/Product/Add" class="add-button">
+                <i class="fas fa-plus"></i>
+                Add New Product
+            </a>
+            <a href="/Product/List" style="position:absolute; top:20px; right:20px;" class="add-button">
+                <i class="fas fa-list"></i> List Products
+            </a>
+        </div>
+
+        @if (Model != null && Model.Any())
+        {
+            <table class="products-table">
+                <thead>
+                    <tr>
+                        <th data-sort="Name"></th>
+                        <th data-sort="calories">Calorie</th>
+                        <th data-sort="fat">Fat</th>
+                        <th data-sort="protein">Protein</th>
+                        <th data-sort="price">Price</th>
+                        <th data-sort="date">Created Add </th>
+                        <th>Actions</th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var p in Model)
+                    {
+                        <tr>
+                            <td>@p.Name</td>
+                            <td>@p.Calories</td>
+                            <td>@p.Fat</td>
+                            <td>@p.Protein</td>
+                            <td>@p.Price</td>
+                            <td>@p.CreatedAt?.ToString("dd.MM.yyyy HH:mm")</td>
+                            <td>
+                                <span class="action-buttons">
+                                    <a href="@Url.Action("Delete", "Product", new { id = p.Id })"
+                                       class="btn btn-danger btn-sm"
+                                       onclick="return confirm('Are you sure you want to delete this product?')">
+                                        DELETE
+                                    </a>
+                                    <span class="separator">/</span>
+                                    <a href="@Url.Action("Update", "Product", new { id = p.Id })"
+                                       class="btn btn-warning btn-sm">
+                                        UPDATE
+                                    </a>
+                                </span>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <div class="no-products">
+                <i class="fas fa-box-open" style="font-size: 3rem; color: #667eea; margin-bottom: 1rem;"></i>
+                <p>Henüz ürün eklenmemiş.</p>
+            </div>
+        }
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('searchInput');
+            const sortSelect = document.getElementById('sortSelect');
+            const table = document.querySelector('.products-table');
+            const tbody = table?.querySelector('tbody');
+            const rows = tbody?.querySelectorAll('tr');
+
+            // Arama fonksiyonu
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                rows.forEach(row => {
+                    const text = row.textContent.toLowerCase();
+                    row.style.display = text.includes(searchTerm) ? '' : 'none';
+                });
+            });
+
+            // Sıralama fonksiyonu
+            sortSelect.addEventListener('change', function() {
+                const [field, direction] = this.value.split('-');
+                const sortedRows = Array.from(rows).sort((a, b) => {
+                    let aValue = a.children[getColumnIndex(field)].textContent;
+                    let bValue = b.children[getColumnIndex(field)].textContent;
+
+                    if (field === 'calories' || field === 'fat' || field === 'protein') {
+                        aValue = parseFloat(aValue) || 0;
+                        bValue = parseFloat(bValue) || 0;
+                    } else if (field === 'date') {
+                        aValue = new Date(aValue);
+                        bValue = new Date(bValue);
+                    }
+
+                    if (direction === 'asc') {
+                        return aValue > bValue ? 1 : -1;
+                    } else {
+                        return aValue < bValue ? 1 : -1;
+                    }
+                });
+
+                tbody.innerHTML = '';
+                sortedRows.forEach(row => tbody.appendChild(row));
+            });
+
+            // Sütun indeksini bulma fonksiyonu
+            function getColumnIndex(field) {
+                const headers = {
+                    'name': 0,
+                    'calories': 1,
+                    'fat': 2,
+                    'protein': 3,
+                    'date': 4
+                };
+                return headers[field] || 0;
+            }
+        });
+    </script>
+</body>
+</html>

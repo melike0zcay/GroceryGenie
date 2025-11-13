@@ -1,0 +1,173 @@
+﻿@model List<GroceryGenie.Models.ShoppingList>
+
+@{
+    Layout = null;
+    double totalPrice = 0;
+    double totalCalories = 0;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>Alışveriş Listesi</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 800px;
+            background: #fff;
+            color: #333;
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 0 auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 1.5rem;
+        }
+
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #ccc;
+            text-align: left;
+        }
+
+        th {
+            background-color: #667eea;
+            color: white;
+        }
+
+        .totals {
+            font-weight: bold;
+            text-align: right;
+        }
+
+        .back-btn {
+            display: block;
+            width: fit-content;
+            margin: 0 auto;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .btn-danger {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 15px 25px;
+            font-size: 0.9rem; /* daha küçük yazı boyutu */
+        }
+
+        td.actions {
+            width: 80px; /* Buton boyutuna uygun dar sütun */
+            text-align: center;
+        }
+
+        button.btn-small {
+            padding: 4px 8px;
+            font-size: 0.75rem;
+            border-radius: 6px;
+            background-color: #ff4444;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Alışveriş Listeniz</h2>
+
+        @if (Model != null && Model.Any())
+        {
+          
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ürün Adı</th>
+                        <th>Adet</th>
+                        <th>Fiyat</th>
+                        <th>Toplam Tutar</th>
+                        <th>Kalori</th>
+                        <th style="width: 80px;">Sil</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        totalPrice += item.TotalPrice ?? 0;
+                        totalCalories += item.EstimatedCalories ?? 0;
+
+                        <tr>
+                            <td>@item.Product?.Name</td>
+                            <td>@item.Adet</td>
+                            <td>@(item.Product?.Price ?? 0) ₺</td>
+                            <td>@(item.TotalPrice ?? 0) ₺</td>
+                            <td>@(item.EstimatedCalories ?? 0) kcal</td>
+                            <td class="actions">
+                                <form method="post" asp-action="DeleteItem" asp-route-id="@item.Id">
+                                        <button type="submit" class="btn btn-danger">Sil</button>
+                                </form> 
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+
+            <p class="totals">Toplam Harcama: @totalPrice ₺</p>
+            <p class="totals">Toplam Kalori: @totalCalories kcal</p>
+        }
+        else
+        {
+            <p>Henüz alışveriş listeniz boş.</p>
+        }
+
+        <div class="button-group">
+            <a href="/Home/Index" class="btn" >Ana Sayfaya Dön</a>
+
+            <form method="post" asp-action="ClearList">
+                <button type="submit" class="btn btn-danger">Listeyi Temizle</button>
+            </form>
+        </div>
+
+    </div>
+</body>
+</html>
